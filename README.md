@@ -10,14 +10,7 @@ Una aplicación web moderna y minimalista que utiliza Inteligencia Artificial pa
 
 ¡Prueba la aplicación ahora mismo sin instalar nada!
 👇👇👇
-**[LINK_DINAMICO_AQUI]**
-*(Reemplaza esto con tu link de Streamlit Cloud cuando lo despliegues)*
-
-## 📸 Capturas
-
-| Original                                                         | Resultado (Fondo Eliminado)                                           |
-| ---------------------------------------------------------------- | --------------------------------------------------------------------- |
-| ![Antes](https://via.placeholder.com/300x200?text=Imagen+Original) | ![Despues](https://via.placeholder.com/300x200?text=Fondo+Transparente) |
+*[](https://pixelclearai.streamlit.app/)*
 
 ## 💡 Desafíos Técnicos Superados
 
