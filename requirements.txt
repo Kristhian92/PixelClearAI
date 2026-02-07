@@ -1,4 +1,6 @@
 streamlit
-rembg
+rembg[cpu]
+onnxruntime
 pillow
 numpy
+watchdog
